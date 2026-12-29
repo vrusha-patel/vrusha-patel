@@ -74,7 +74,7 @@ M.Tech Data Science Student | Python | SQL | Machine Learning
 ## 🤝 Connect With Me
 
 - GitHub: [@vrusha-patel](https://github.com/vrusha-patel)
-- LinkedIn: [My LinkedIn Profile](https://www.linkedin.com/in/your-profile-name/)
+- LinkedIn: [My LinkedIn Profile](https://www.linkedin.com/in/vrusha-patel2512/)
 
 
 ---
